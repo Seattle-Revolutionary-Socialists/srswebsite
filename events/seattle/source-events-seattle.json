@@ -2,166 +2,105 @@
     "events": [
         {
             "title": "Weekly SRS Meeting",
-            "date": "2026-09-29",
-            "image": "srs_logo.png",
-            "image_alt": "",
-            "topic": "Marxist Economics 101",
-            "time": "7:00 PM - 9:00 PM",
-            "location": "https://bit.ly/srszoomlink"
-        },
-        {
-            "title": "Weekly SRS Meeting",
-            "date": "2026-10-06",
-            "image": "srs_logo.png",
-            "image_alt": "",
-            "topic": "State of the Philippines: A Marxist Perspective",
-            "time": "7:00 PM - 9:00 PM",
-            "location": "https://bit.ly/srszoomlink"
-        },
-        {
-            "title": "Weekly SRS Meeting",
-            "date": "2026-10-13",
-            "image": "srs_logo.png",
-            "image_alt": "",
-            "topic": "Enemy Feminisms: Introduction and Chapter 1",
-            "time": "7:00 PM - 9:00 PM",
-            "location": "https://bit.ly/srszoomlink"
-        },
-        {
-            "title": "Weekly SRS Meeting",
-            "date": "2026-10-20",
-            "image": "srs_logo.png",
-            "image_alt": "",
-            "topic": "What is Democratic Socialism?",
-            "time": "7:00 PM - 9:00 PM",
-            "location": "https://bit.ly/srszoomlink"
-        },
-        {
-            "title": "Weekly SRS Meeting",
-            "date": "2026-10-27",
-            "image": "srs_logo.png",
-            "image_alt": "",
-            "topic": "Enemy Feminisms: Chapter 2",
-            "time": "7:00 PM - 9:00 PM",
-            "location": "https://bit.ly/srszoomlink"
-        },
-        {
-            "title": "Weekly SRS Meeting",
-            "date": "2026-11-03",
-            "image": "srs_logo.png",
-            "image_alt": "",
-            "topic": "Enemy Feminisms: Chapter 3",
-            "time": "7:00 PM - 9:00 PM",
-            "location": "https://bit.ly/srszoomlink"
-        },
-        {
-            "title": "Weekly SRS Meeting",
-            "date": "2026-11-10",
-            "image": "srs_logo.png",
-            "image_alt": "",
-            "topic": "Legacy of the October Revolution",
-            "time": "7:00 PM - 9:00 PM",
-            "location": "https://bit.ly/srszoomlink"
-        },
-        {
-            "title": "Weekly SRS Meeting",
-            "date": "2026-11-17",
-            "image": "srs_logo.png",
-            "image_alt": "",
-            "topic": "Sexual relations and the working class",
-            "time": "7:00 PM - 9:00 PM",
-            "location": "https://bit.ly/srszoomlink"
-        },
-        {
-            "title": "Weekly SRS Meeting",
-            "date": "2026-11-24",
-            "image": "srs_logo.png",
-            "image_alt": "",
-            "topic": "Enemy Feminisms: Chapter 4",
-            "time": "7:00 PM - 9:00 PM",
-            "location": "https://bit.ly/srszoomlink"
-        },
-        {
-            "title": "Weekly SRS Meeting",
-            "date": "2026-12-01",
-            "image": "srs_logo.png",
-            "image_alt": "",
-            "topic": "Land Back",
-            "time": "7:00 PM - 9:00 PM",
-            "location": "https://bit.ly/srszoomlink"
-        },
-        {
-            "title": "Weekly SRS Meeting",
-            "date": "2026-12-08",
-            "image": "srs_logo.png",
-            "image_alt": "",
-            "topic": "Enemy Feminisms: Chapter 5",
-            "time": "7:00 PM - 9:00 PM",
-            "location": "https://bit.ly/srszoomlink"
-        },
-        {
-            "title": "Weekly SRS Meeting",
-            "date": "2026-12-15",
-            "image": "srs_logo.png",
-            "image_alt": "",
-            "topic": "ACAB: The Capitalist State",
-            "time": "7:00 PM - 9:00 PM",
-            "location": "https://bit.ly/srszoomlink"
-        },
-        {
-            "title": "Weekly SRS Meeting",
             "date": "2026-12-29",
             "image": "srs_logo.png",
-            "image_alt": "",
+            "image_alt": "SRS Logo",
             "topic": "Enemy Feminisms: Chapter 6",
             "time": "7:00 PM - 9:00 PM",
             "location": "https://bit.ly/srszoomlink"
         },
         {
-            "title": "Weekly Marxist Fundamentals Reading Group",
-            "startDate": "2026-09-14",
-            "endDate": "2026-10-26",
-            "dayOfWeek": "Monday",
-            "recurring": true,
-            "image": "peoples_guide.jpeg",
-            "image_alt": "A flyer listing syllabus in SRS' weekly Marxist fundamentals study group",
-            "topic": "The People's Guide to Capitalism by Hadas Thier",
+            "title": "Weekly SRS Meeting",
+            "date": "2027-01-05",
+            "image": "srs_logo.png",
+            "image_alt": "SRS Logo",
+            "topic": "Fascism: What is it?",
             "time": "7:00 PM - 9:00 PM",
             "location": "https://bit.ly/srszoomlink"
         },
         {
-            "title": "Weekly Marxist Fundamentals Reading Group",
-            "startDate": "2026-11-02",
-            "endDate": "2026-11-16",
-            "dayOfWeek": "Monday",
-            "recurring": true,
-            "image": "utopian_and_scientific.jpg",
-            "image_alt": "Socialism: Utopian and Scientific by Friedrich Engels book cover",
-            "topic": "Socialism: Utopian and Scientific by Friedrich Engels",
+            "title": "Weekly SRS Meeting",
+            "date": "2027-01-12",
+            "image": "srs_logo.png",
+            "image_alt": "SRS Logo",
+            "topic": "Enemy Feminisms: Chapter 7",
             "time": "7:00 PM - 9:00 PM",
             "location": "https://bit.ly/srszoomlink"
         },
         {
-            "title": "Weekly Marxist Fundamentals Reading Group",
-            "startDate": "2026-11-23",
-            "endDate": "2026-11-30",
-            "dayOfWeek": "Monday",
-            "recurring": true,
-            "image": "fascism_what_it_is.png",
-            "image_alt": "Fascism: What It Is and How to Fight It by Leon Trotsky book cover",
-            "topic": "Fascism: What It Is and How to Fight It by Leon Trotsky",
+            "title": "Weekly SRS Meeting",
+            "date": "2027-01-19",
+            "image": "srs_logo.png",
+            "image_alt": "SRS Logo",
+            "topic": "A discussion on Perfect Victims by Mohammed el-Kurd",
             "time": "7:00 PM - 9:00 PM",
             "location": "https://bit.ly/srszoomlink"
         },
         {
-            "title": "Weekly Marxist Fundamentals Reading Group",
+            "title": "Weekly SRS Meeting",
+            "date": "2027-01-26",
+            "image": "srs_logo.png",
+            "image_alt": "SRS Logo",
+            "topic": "Enemy Feminisms: Chapter 8",
+            "time": "7:00 PM - 9:00 PM",
+            "location": "https://bit.ly/srszoomlink"
+        },
+        {
+            "title": "Weekly SRS Meeting",
+            "date": "2027-02-02",
+            "image": "srs_logo.png",
+            "image_alt": "SRS Logo",
+            "topic": "The Seattle General Strike of 1919",
+            "time": "7:00 PM - 9:00 PM",
+            "location": "https://bit.ly/srszoomlink"
+        },
+        {
+            "title": "Weekly SRS Meeting",
+            "date": "2027-02-09",
+            "image": "srs_logo.png",
+            "image_alt": "SRS Logo",
+            "topic": "Enemy Feminisms: Chapter 9",
+            "time": "7:00 PM - 9:00 PM",
+            "location": "https://bit.ly/srszoomlink"
+        },
+        {
+            "title": "Weekly SRS Meeting",
+            "date": "2027-02-16",
+            "image": "srs_logo.png",
+            "image_alt": "SRS Logo",
+            "topic": "A discussion on Against Tech Oligarchy by JS Tan and Clarissa Redwine",
+            "time": "7:00 PM - 9:00 PM",
+            "location": "https://bit.ly/srszoomlink"
+        },
+        {
+            "title": "Weekly SRS Meeting",
+            "date": "2027-02-23",
+            "image": "srs_logo.png",
+            "image_alt": "SRS Logo",
+            "topic": "Enemy Feminisms: Chapter 10",
+            "time": "7:00 PM - 9:00 PM",
+            "location": "https://bit.ly/srszoomlink"
+        },
+        {
+            "title": "Weekly Marxist Foundations Reading Group",
             "startDate": "2026-12-07",
-            "endDate": "2027-01-04",
+            "endDate": "2027-01-11",
             "dayOfWeek": "Monday",
             "recurring": true,
             "image": "imperialism.jpg",
             "image_alt": "Imperialism: The Highest Stage of Capitalism by Vladimir Lenin book cover",
             "topic": "Imperialism: The Highest Stage of Capitalism by Vladimir Lenin",
+            "time": "7:00 PM - 9:00 PM",
+            "location": "https://bit.ly/srszoomlink"
+        },
+        {
+            "title": "Weekly Marxist Foundations Reading Group",
+            "startDate": "2027-01-18",
+            "dayOfWeek": "Monday",
+            "recurring": true,
+            "image": "party_and_class.jpg",
+            "image_alt": "Party and Class by Chris Harman book cover",
+            "topic": "Party and Class by Chris Harman",
             "time": "7:00 PM - 9:00 PM",
             "location": "https://bit.ly/srszoomlink"
         },
